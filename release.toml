@@ -13,6 +13,9 @@ dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
   { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
 ]
+build_args = """
+  IMAGE_TAG = ""
+"""
 
 ##
 
@@ -31,6 +34,9 @@ dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
   { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
 ]
+build_args = """
+  IMAGE_TAG = ""
+"""
 
 ##
 

@@ -15,7 +15,7 @@ repo = "moghtech/komodo"
 branch = "2.0.0"
 dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" }
 ]
 
 ##
@@ -37,7 +37,7 @@ repo = "moghtech/komodo"
 branch = "2.0.0"
 dockerfile_path = "bin/binaries.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" }
 ]
 
 ##
@@ -65,7 +65,7 @@ repo = "moghtech/komodo"
 branch = "2.0.0"
 dockerfile_path = "bin/cli/multi-arch.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" },
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
   { domain = "docker.io", account = "moghtech" }
 ]
 extra_args = [
@@ -104,7 +104,7 @@ repo = "moghtech/komodo"
 branch = "2.0.0"
 dockerfile_path = "bin/core/multi-arch.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" },
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
   { domain = "docker.io", account = "moghtech" }
 ]
 extra_args = [
@@ -144,7 +144,7 @@ repo = "moghtech/komodo"
 branch = "2.0.0"
 dockerfile_path = "bin/periphery/multi-arch.Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" },
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" },
   { domain = "docker.io", account = "moghtech" }
 ]
 extra_args = [
@@ -177,7 +177,7 @@ repo = "moghtech/komodo"
 branch = "2.0.0"
 dockerfile_path = "ui/Dockerfile"
 image_registry = [
-  { domain = "ghcr.io", account = "mbecker20", organization = "moghtech" }
+  { domain = "ghcr.io", account = "moghbot", organization = "moghtech" }
 ]
 
 ##
@@ -187,8 +187,7 @@ name = "upload-komodo-binaries-dev"
 tags = ["komodo", "dev", "binaries"]
 [repo.config]
 builder = "x86_64-builder"
-git_provider = "forge.mogh.tech"
-repo = "public/komodo-build"
+repo = "moghtech/komodo-build"
 on_clone.command = """
 bash ./upload-binaries.sh \
   [[KOMODO_DEV_TAG]] \

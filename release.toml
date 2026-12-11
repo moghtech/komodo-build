@@ -186,7 +186,7 @@ name = "publish-komodo-release"
 tags = ["komodo", "release"]
 [action.config]
 file_contents = """
-const BRANCH = "2.4.0";
+const BRANCH = "main";
 const VERSION = "2.4.0";
 const TAG = "release-1";
 
